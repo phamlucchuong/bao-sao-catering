@@ -1,0 +1,11 @@
+with-expecter: true
+dir: "internal/{{.InterfaceDir}}/mocks"
+mockname: "Mock{{.InterfaceName}}"
+outpkg: mocks
+packages:
+  github.com/chuongpl/basao-backend/internal/repository:
+    interfaces:
+      UserRepository:
+      RoleRepository:
+      PermissionRepository:
+      KitchenRepository:
